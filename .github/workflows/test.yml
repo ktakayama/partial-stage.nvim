@@ -14,7 +14,7 @@ jobs:
         with:
           repository: nvim-lua/plenary.nvim
           path: nvim-lua/plenary.nvim
-      - uses: rhysd/action-setup-vim@febef33995d6649302e9d88dda81e071b68f16a7 # v1
+      - uses: rhysd/action-setup-vim@6bdd3f21930f4d3603cae241f2addd0df566dad8 # v1
         with:
           neovim: true
       - run: make test
